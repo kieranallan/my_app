@@ -1,4 +1,4 @@
-<section class='bg-stone-800 px-4 py-4 rounded'>
+<%= render 'shared/box' do %>
   <%= tag.div(flash[:alert], style: "color:red") if flash[:alert] %>
   <%= tag.div(flash[:notice], style: "color:green") if flash[:notice] %>
 
@@ -36,4 +36,4 @@
   <% end %>
 
   <%= link_to("Forgot password?", new_password_path, class: 'text-blue-400 hover:underline') %>
-</section>
+<% end %>
