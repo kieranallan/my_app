@@ -1,7 +1,9 @@
 require 'test_helper'
 
 class UserTest < ActiveSupport::TestCase
-  # test "the truth" do
-  #   assert true
-  # end
+  test 'factory creates a user' do
+    assert_difference('User.count', 1) do
+      FactoryBot.create(:user)
+    end
+  end
 end
