@@ -1,4 +1,4 @@
-Environment variables:
+Required environment variables:
 POSTGRES_PASSWORD
 
 Run postgres:
