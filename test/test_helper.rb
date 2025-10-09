@@ -8,3 +8,13 @@ module ActiveSupport
     parallelize(workers: :number_of_processors)
   end
 end
+
+module SignInHelpers
+  def sign_in_as(user, password: 'password')
+    post(session_path, params: { email_address: user.email_address, password: })
+  end
+end
+
+class ActionDispatch::IntegrationTest
+  include SignInHelpers
+end
