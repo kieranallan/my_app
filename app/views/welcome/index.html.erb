@@ -1,1 +1,2 @@
 <p>Welcome, <%= Current.user.first_name %></p>
+<%= button_to('Logout', session_path, method: :delete) %>
