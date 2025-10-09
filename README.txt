@@ -1,5 +1,7 @@
 Run postgres:
 
+Set POSTGRES_PASSWORD
+
 docker compose up -d
 
 Test postgres:
