@@ -11,6 +11,12 @@ services:
     #    tmpfs:
     #      size: 134217728 # 128*2^20 bytes = 128Mb
     environment:
-      POSTGRES_PASSWORD: example
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
     ports:
       - 127.0.0.1:5432:5432
+    secrets:
+      - db_password
+
+secrets:
+  db_password:
+    file: ./db_password.txt
