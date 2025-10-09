@@ -6,4 +6,12 @@ class UserTest < ActiveSupport::TestCase
       FactoryBot.create(:user)
     end
   end
+
+  test 'presence validations' do
+    user = FactoryBot.build(:user, first_name: nil, email_address: nil, password: nil)
+
+    user.validate
+
+    assert(user.errors.added?(:first_name, :blank))
+  end
 end
