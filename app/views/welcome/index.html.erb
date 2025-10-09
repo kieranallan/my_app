@@ -1,11 +1,9 @@
-<div>
-  <h1 class='text-lg font-bold mb-2'>Welcome, <%= Current.user.first_name %></h1>
-  <%= 
-    button_to(
-      'Sign out',
-      session_path,
-      method: :delete,
-      class: "border rounded mb-2 px-1 py-1 bg-stone-700 hover:bg-stone-800 transition-colors duration-100 cursor-pointer"
-    )
-  %>
-</div>
+<h1 class='text-lg font-bold mb-2'>Welcome, <%= Current.user.first_name %></h1>
+<%= 
+  button_to(
+    'Sign out',
+    session_path,
+    method: :delete,
+    class: "border rounded mb-2 px-1 py-1 bg-stone-700 hover:bg-stone-800 transition-colors duration-100 cursor-pointer"
+  )
+%>
