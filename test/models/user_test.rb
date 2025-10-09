@@ -13,5 +13,7 @@ class UserTest < ActiveSupport::TestCase
     user.validate
 
     assert(user.errors.added?(:first_name, :blank))
+    assert(user.errors.added?(:email_address, :blank))
+    assert(user.errors.added?(:password, :blank))
   end
 end
