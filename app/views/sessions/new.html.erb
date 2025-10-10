@@ -5,34 +5,32 @@
   <%= form_with(url: session_path) do |form| %>
     <%= form.label(:email_address) %>
     <br>
-    <%=
-      form.email_field(
-        :email_address,
-        required: true,
-        autofocus: true,
-        autocomplete: "username",
-        value: params[:email_address],
-        class: "border rounded mb-2 px-1 py-1"
-      )
-    %>
+  
+    <%= form.email_field(
+      :email_address,
+      required: true,
+      autofocus: true,
+      autocomplete: "username",
+      value: params[:email_address],
+      class: "border rounded mb-2 px-1 py-1"
+    ) %>
     <br>
+
     <%= form.label(:password) %>
     <br>
-    <%=
-      form.password_field(
-        :password,
-        required: true,
-        autocomplete: "current-password",
-        class: "border rounded mb-2 px-1 py-1"
-      )
-    %>
+
+    <%= form.password_field(
+      :password,
+      required: true,
+      autocomplete: "current-password",
+      class: "border rounded mb-2 px-1 py-1"
+    ) %>
     <br>
-    <%=
-      form.submit(
-        "Sign in",
-        class: "border rounded mb-2 px-1 py-1 bg-stone-700 hover:bg-stone-800 transition-colors duration-100 cursor-pointer"
-      )
-    %>
+
+    <%= form.submit(
+      "Sign in",
+      class: "border rounded mb-2 px-1 py-1 bg-stone-700 hover:bg-stone-800 transition-colors duration-100 cursor-pointer"
+    ) %>
   <% end %>
 
   <%= link_to("Forgot password?", new_password_path, class: 'text-blue-400 hover:underline') %>
